@@ -1,0 +1,3 @@
+# The project root holds secrets (.env) and the database. Apache must never serve it.
+# Run the site with "php artisan serve", or point a virtual host at the public/ folder.
+Require all denied
